@@ -49,28 +49,36 @@ public class Personaggio {
         return pos;
     }
 
-    public void getPv(int pv) {
+    public void setPv(int pv) {
         this.pv = pv;
     }
 
-    public void getDef(int def) {
+    public void setDef(int def) {
         this.def = def;
     }
 
-    public void getAtk(int ark) {
+    public void setAtk(int ark) {
         this.atk = atk;
     }
 
-    public void getRange(int range) {
+    public void setRange(int range) {
         this.range = range;
     }
 
-    public void getNome(String nome) {
+    public void setNome(String nome) {
         this.nome = nome;
     }
 
-    public void getPos(Posizione pos) {
+    public void setPos(Posizione pos) {
         this.pos = pos;
+    }
+
+    public boolean isMorto() {
+        boolean ris = false;
+        if (pv <= 0) {
+            ris = true;
+        }
+        return ris;
     }
 
 }
