@@ -81,4 +81,18 @@ public class Personaggio {
         return ris;
     }
 
+    public void prendiDanno(int atk) {
+        int danno = atk - (def * atk / 100);
+        if (danno > 0) {
+            pv -= danno;
+        }
+    }
+
+    @Override
+    public String toString() {
+        return "Personaggio{\n  range:" + range
+                + "\n   atk:" + atk + "\n   def:" + def + "\n   pv:"
+                + pv + "\n  nome:" + nome + "\n pos:" 
+                + pos.toString() + "\n}";
+    }
 }
