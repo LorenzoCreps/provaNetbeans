@@ -44,5 +44,4 @@ public class Posizione {
     public String toString() {
         return "Posizione{\n   x:" + x + "\n   y:" + y + "\n}";
     }
-
 }
