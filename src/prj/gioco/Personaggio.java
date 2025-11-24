@@ -87,6 +87,8 @@ public class Personaggio {
             pv -= danno;
         }
     }
+    
+    
 
     @Override
     public String toString() {
