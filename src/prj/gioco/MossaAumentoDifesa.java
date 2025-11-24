@@ -8,6 +8,15 @@ package prj.gioco;
  *
  * @author LORENZO.CREPALDI
  */
-public class MossaAumentoDifesa {
-    
+public class MossaAumentoDifesa extends MosseSpeciali {
+
+    public MossaAumentoDifesa(int bonus) {
+        super(bonus);
+    }
+
+    @Override
+    public void applica(Personaggio p) {
+        p.setDef(p.getDef() + bonus);
+    }
 }
+

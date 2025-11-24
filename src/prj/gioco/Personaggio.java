@@ -73,7 +73,7 @@ public class Personaggio {
         this.pos = pos;
     }
 
-    public boolean isMorto() {
+    private boolean isMorto() {
         boolean ris = false;
         if (pv <= 0) {
             ris = true;
@@ -82,19 +82,21 @@ public class Personaggio {
     }
 
     public void prendiDanno(int atk) {
-        int danno = atk - (def * atk / 100);
-        if (danno > 0) {
-            pv -= danno;
+        if (!isMorto()) {
+            int danno = atk - (def * atk / 100);
+            if (danno > 0) {
+                pv -= danno;
+            }
+        } else {
+            pv = 0;
         }
     }
-    
-    
 
     @Override
     public String toString() {
         return "Personaggio{\n  range:" + range
                 + "\n   atk:" + atk + "\n   def:" + def + "\n   pv:"
-                + pv + "\n  nome:" + nome + "\n pos:" 
+                + pv + "\n  nome:" + nome + "\n pos:"
                 + pos.toString() + "\n}";
     }
 }
